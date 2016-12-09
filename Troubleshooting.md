@@ -1,4 +1,4 @@
-This page addresses the most common technical issues that users have faced in getting set up with Corda. If you are facing an issue that is not covered here, please reach out on our [Slack channel](https://slack.corda.net/) or [forum](https://discourse.corda.net/).
+This page addresses the most common technical issues that users have faced in getting set up with Corda. If you are facing an issue that is not covered here, please reach out on our [Slack channel](https://slack.corda.net/) or the [forum](https://discourse.corda.net/).
 
 # Building on the master branch
 
