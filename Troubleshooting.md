@@ -26,7 +26,7 @@ Ensure that you are on the latest stable branch (e.g. `release-M6`), and that yo
 
 # Issues installing Gradle
 
-Gradle does not need to be installed to run the corDapp template or the samples. You can use the Gradle Wrapper instead, by running the following commands:
+Gradle does not need to be installed to run the CorDapp template or the samples. You can use the Gradle Wrapper instead, by running the following commands:
 
 **Windows**:
 `gradle.bat TASKNAME`
