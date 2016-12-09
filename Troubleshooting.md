@@ -28,7 +28,7 @@ Ensure that you are on the latest stable branch (e.g. `release-M6`), and that yo
 
 ### “Unresolved reference: javafx”
 
-JavaFX is not bundled with the OpenJDK, and you will need to install OpenJFX separately.
+JavaFX is not bundled with OpenJDK, and you will need to install OpenJFX separately.
 
 ### “xterm: command not found”
 
