@@ -24,6 +24,16 @@ If you open the corda/cordapp-template repos in IntelliJ using "Import" rather t
 
 Ensure that you are on the latest stable branch (e.g. `release-M6`), and that you have imported the Gradle project.
 
+# Issues installing Gradle
+
+Gradle does not need to be installed to run the corDapp template or the samples. You can use the Gradle Wrapper instead, by running the following commands:
+
+**Windows**:
+`gradle.bat TASKNAME`
+
+**Unix**:
+`./gradlew TASKNAME`
+
 # Other
 
 ### “Unresolved reference: javafx”
