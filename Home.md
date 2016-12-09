@@ -1,5 +1,6 @@
 Welcome to the Corda wiki!
 
-This area is currently under development, but is likely to be used to share structured documents and design materials supporting code development. 
-
-In the meantime, discussion is taking place on the forum: [https://discourse.corda.net](https://discourse.corda.net)
+Information on Corda is available from a number of sources:
+* [The Corda docs](https://docs.corda.net/)
+* [The Corda Slack channel](https://slack.corda.net/)
+* [The Corda Discourse forum](https://discourse.corda.net/)
