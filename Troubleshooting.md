@@ -2,7 +2,7 @@ This page addresses the most common technical issues that users have faced in ge
 
 # Building on the master branch
 
-When you clone the corda or cordapp-template repos, they will default to the `master` branch. The `master` branch is being continuously developed upon, and its features will not necessarily be in line with the state of Corda as described in the docs. The `master` branch of the corDapp Template in particular will often break in response to changes in the main corda repo.
+When you clone the corda or cordapp-template repos, they will default to the `master` branch. The `master` branch is being continuously developed upon, and its features will not necessarily be in line with the state of Corda as described in the docs. The `master` branch of the CorDapp Template in particular will often break in response to changes in the main corda repo.
 
 If you are facing issues on the `master` branch, the first step is always to checkout the latest stable branch instead (e.g. `release-M6`), and see whether this resolves the issue.
 
