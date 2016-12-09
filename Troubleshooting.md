@@ -20,6 +20,10 @@ After opening the corda/cordapp-template repos in IntelliJ, you must build the s
 
 If you open the corda/cordapp-template repos in IntelliJ using "Import" rather than "Open", a bug in IntelliJ will cause the pre-packaged run configurations to be erased. You can restore them by running `git checkout .idea/runConfiguration` or using the version control tab in IntelliJ to undelete the files.
 
+### “Run build” fails in 0ms when running the 'Install' task
+
+Ensure that you are on the latest stable branch (e.g. `release-M6`), and that you have imported the Gradle project.
+
 # Other
 
 ### “Unresolved reference: javafx”
