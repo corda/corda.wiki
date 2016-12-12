@@ -1,5 +1,3 @@
-# Corda Open Source Approach
-
 ## Corda Software Delivery
 Corda development is delivered using an Agile approach. Future development work is defined by lead developers, taking input from the wider development team and the open source community. This future work is broken down into Stories (work items defining a particular feature or which contribute to a feature). Stories are held in a Backlog of work with the highest priority Stories being at the top of the Backlog. Lower priority Stories are at the bottom of the Backlog. On a regularly scheduled basis, say every 4 weeks, Stories are taken from the top of Backlog and added to the next upcoming Sprint (tranche of activity) during a Sprint Planning session. To maximise the efficiency of these Sprint Planning sessions a Backlog Grooming / Refinement activity is completed with the lead developers and strategists a few days in advance to validate which Stories are likely to make it into the next Sprint and identify any Stories which need to be enriched to be more understandable. A new release of Corda is made at the end of each Sprint.
 
