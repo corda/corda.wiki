@@ -5,6 +5,9 @@ Some other supporting activities:
 * Sprint Retrospectives are done just before Sprint Planning to look back at the just-completed Sprint to identify actions in an effort to improve the efficiency, value and output of the next Sprint.
 * The last week of a Sprint is dedicated to TODO and technology housekeeping activities. This helps prevent the build up of technical debt.
 
+## Viewing Development Activity
+The Corda development work is captured and organised in the Atlassian JIRA product. The Corda project is made publicly available in a read-only mode: https://r3-cev.atlassian.net/projects/CORDA/
+
 ## Contributing To Corda
 To start contributing you can fork our repo and begin making pull requests. Please use descriptive commit messages.
 
@@ -33,9 +36,6 @@ The open source community can submit bugs and enhancement requests via Github Is
 ## Corda Releases
 The latest Corda code is made available to the open source community as Milestone releases on Github: https://github.com/corda
 Milestone releases are end-of-Sprint snapshots of the Corda codebase and should not be considered a production-ready, or even pilot-ready version. When these versions do become available it will be made very clear how and where they can be used. As a result Milestone releases should be treated with some caution because there remains work to be done. Bear in mind if a feature or concept is not included in the Milestone release that does not mean we are not thinking about and designing for it.
-
-## Viewing Development Activity
-The Corda development work is captured and organised in the Atlassian JIRA product. The Corda project is made publicly available in a read-only mode: https://r3-cev.atlassian.net/projects/CORDA/
 
 ## Staying In Touch
 The open source community has a direct link into the Corda development team via:
