@@ -12,7 +12,7 @@ Especially at this pre-production stage, developing CorDapps for the Corda platf
 
 * **Git**
 
-   Corda and the CorDapp Template are stored on GitHub. You should be comfortable using Git to clone these repos to your local machine and checkout the tags you want to work from. You can learn the basics of Git [here](https://try.github.io).
+   Corda and the CorDapp Template are stored on GitHub. You should be comfortable using Git to clone these repos to your local machine and check out the tags you want to work from. You can learn the basics of Git [here](https://try.github.io).
 
 * **Corda's conceptual underpinnings**
 
