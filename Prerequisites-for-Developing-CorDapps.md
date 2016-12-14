@@ -8,7 +8,7 @@ Especially at this pre-production stage, developing CorDapps for the Corda platf
 
 * **The command line**
 
-   CorDapps can be developed in an IDE, but you should still be familiar with the basics such as navigating around using `cd`.
+   CorDapps can be developed in an IDE, but you should still be familiar with command line basics such as navigating around using `cd`.
 
 * **Git**
 
