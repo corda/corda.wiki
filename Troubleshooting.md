@@ -18,11 +18,17 @@ After opening the corda/cordapp-template repos in IntelliJ, you must build the s
 
 ### No run configurations are present
 
-If you open the corda/cordapp-template repos in IntelliJ using "Import" rather than "Open", a bug in IntelliJ will cause the pre-packaged run configurations to be erased. You can restore them by running `git checkout .idea/runConfiguration` or using the version control tab in IntelliJ to undelete the files.
+If you open the corda/cordapp-template repos in IntelliJ using "Import" rather than "Open", a bug in IntelliJ will cause the pre-packaged run configurations to be erased. You can restore them by running `git checkout .idea/runConfiguration` or by using the version control tab in IntelliJ to undelete the files.
 
 ### “Run build” fails in 0ms when running the 'Install' task
 
 Ensure that you are on the latest stable branch (e.g. `release-M6`), and that you have imported the Gradle project.
+
+### IntelliJ complains about lack of an SDK
+
+If when attempting to open the project (including importing a Gradle project), IntelliJ refuses because an SDK has not been selected, you may need to fix the project structure. You can do this by following [these instructions](https://www.jetbrains.com/help/idea/2016.2/configuring-global-project-and-module-sdks.html). The correct JDK is often found at a path such as jdk1.8.0_xx…/Contents/Home
+
+Ensure that you have the Project language level set at as 8. If you are having trouble selecting the correct JDK, the Jetbrains website offers the following guidelines.
 
 # Issues installing Gradle
 
