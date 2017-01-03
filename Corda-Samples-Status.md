@@ -1,9 +1,9 @@
-As at 21 December 2016 @ 5pm
+As at 03/Jan/2017
 
 **Platform**|**Method**|**Version**|**Template**|**Trader Demo**|**IRS Demo command line**|**IRS Demo Web App**|**Simm demo**|**Dist Notary**|**Bank of Corda**|**Attachment demo**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 Mac/Linux |Command Line|Master|✓|✓|Issue raised|Throws exception when creating trade|✓|✓|✓|✓
-Mac/Linux |IntelliJ|Master|✓|✓|✓|Throws exception when creating trade|✓|Issue raised|✓|Issue raised
+Mac/Linux |IntelliJ|Master|✓|✓|✓|Throws exception when creating trade|✓|✓|✓|Issue raised
 Windows |Command Line|Master|✓|Issue raised|?|?|?|?|?|?
 Windows |IntelliJ|Master|✓|✓|?|?|?|?|?|?
 
