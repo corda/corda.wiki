@@ -13,6 +13,7 @@ Samples that work on the `Master` branch, as on 03/Jan/2017:
 |Bank of Corda|✓|
 |Attachment Demo|✓|
 
+***
 
 #Mac/Linux - IntelliJ:
 
@@ -26,6 +27,7 @@ Samples that work on the `Master` branch, as on 03/Jan/2017:
 |Bank of Corda|✓|
 |Attachment Demo|✓|
 
+***
 
 #Windows - command line:
 
@@ -39,6 +41,7 @@ Samples that work on the `Master` branch, as on 03/Jan/2017:
 |Bank of Corda|?|
 |Attachment Demo|?|
 
+***
 
 #Windows - IntelliJ:
 
