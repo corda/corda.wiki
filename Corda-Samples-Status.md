@@ -7,7 +7,7 @@ Samples that work on the `Master` branch, as on 03/Jan/2017:
 |:------:|:--------:|
 |Template|✓|
 |Trader Demo|✓|
-|IRS Demo|Issue raised: https://github.com/corda/corda/issues/74|
+|IRS Demo|Issues raised: https://github.com/corda/corda/issues/74; https://github.com/corda/corda/issues/81|
 |Simm Demo|✓|
 |Dist Notary|✓|
 |Bank of Corda|✓|
@@ -21,7 +21,7 @@ Samples that work on the `Master` branch, as on 03/Jan/2017:
 |:------:|:--------:|
 |Template|✓|
 |Trader Demo|✓|
-|IRS Demo|Issue raised for web-app|
+|IRS Demo|Issue raised: https://github.com/corda/corda/issues/81|
 |Simm Demo|✓|
 |Dist Notary|✓|
 |Bank of Corda|✓|
