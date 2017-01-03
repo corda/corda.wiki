@@ -1,7 +1,7 @@
 Samples that work on the `Master` branch, as on 03/Jan/2017:
 
 
-#Mac/Linux - command line:
+##Mac/Linux - command line:
 
 |**Demo**|**Status**|
 |:------:|:--------:|
@@ -15,7 +15,7 @@ Samples that work on the `Master` branch, as on 03/Jan/2017:
 
 ***
 
-#Mac/Linux - IntelliJ:
+##Mac/Linux - IntelliJ:
 
 |**Demo**|**Status**|
 |:------:|:--------:|
@@ -29,7 +29,7 @@ Samples that work on the `Master` branch, as on 03/Jan/2017:
 
 ***
 
-#Windows - command line:
+##Windows - command line:
 
 |**Demo**|**Status**|
 |:------:|:--------:|
@@ -43,7 +43,7 @@ Samples that work on the `Master` branch, as on 03/Jan/2017:
 
 ***
 
-#Windows - IntelliJ:
+##Windows - IntelliJ:
 
 |**Demo**|**Status**|
 |:------:|:--------:|
