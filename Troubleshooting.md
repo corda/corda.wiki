@@ -40,11 +40,30 @@ Gradle does not need to be installed to run the CorDapp template or the samples.
 **Unix**:
 `./gradlew TASKNAME`
 
+## Unresolved reference: javafx
+
+JavaFX is not bundled with OpenJDK, and you will need to install OpenJFX separately. If you are using OpenJDK and get an 'Unresolved reference: javafx' error:
+
+    [...]
+    :check UP-TO-DATE
+    :build UP-TO-DATE
+    :deployNodes
+    :client:compileKotlin
+    Using experimental kotlin incremental compilation
+    e: /var/data/projects/abnamro/corda_workshop/corda/client/src/main/kotlin/net/corda/client/fxutils/AggregatedList.kt: (3, 8): Unresolved reference: javafx
+    e: /var/data/projects/abnamro/corda_workshop/corda/client/src/main/kotlin/net/corda/client/fxutils/AggregatedList.kt: (4, 8): Unresolved reference: javafx
+    [...]
+
+
+You may need to install openjfx:
+
+`sudo apt install openjfx`
+
+and maybe:
+
+`sudo apt install libopenjfx-jav`
+
 ## Other
-
-### “Unresolved reference: javafx”
-
-JavaFX is not bundled with OpenJDK, and you will need to install OpenJFX separately.
 
 ### “xterm: command not found”
 
