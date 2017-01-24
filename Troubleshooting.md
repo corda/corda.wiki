@@ -63,8 +63,6 @@ and maybe:
 
 `sudo apt install libopenjfx-jav`
 
-## Other
-
-### “xterm: command not found”
+## “xterm: command not found”
 
 Install xterm, which is required to run the samples.
