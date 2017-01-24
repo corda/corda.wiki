@@ -28,7 +28,7 @@ Ensure that you are on the latest stable branch (e.g. `release-M6`), and that yo
 
 If when attempting to open the project (including importing a Gradle project), IntelliJ refuses because an SDK has not been selected, you may need to fix the project structure. You can do this by following [these instructions](https://www.jetbrains.com/help/idea/2016.2/configuring-global-project-and-module-sdks.html). The correct JDK is often found at a path such as jdk1.8.0_xx…/Contents/Home
 
-Ensure that you have the Project language level set at as 8. If you are having trouble selecting the correct JDK, the Jetbrains website offers the following guidelines.
+Ensure that you have the project language level set at as 8. If you are having trouble selecting the correct JDK, the Jetbrains website offers the following guidelines.
 
 ## Issues installing Gradle
 
