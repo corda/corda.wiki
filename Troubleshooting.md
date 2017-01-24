@@ -30,6 +30,10 @@ If when attempting to open the project (including importing a Gradle project), I
 
 Ensure that you have the project language level set at as 8. If you are having trouble selecting the correct JDK, the Jetbrains website offers the following guidelines.
 
+### "Unable to make the module: related gradle configuration was not found. Please, re-import the Gradle project and try again"
+
+This can be solved in some instances by upgrading IntelliJ to the latest version.
+
 ## Issues installing Gradle
 
 Gradle does not need to be installed to run the CorDapp template or the samples. You can use the Gradle Wrapper instead, by running the following commands:
