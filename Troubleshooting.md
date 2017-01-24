@@ -1,6 +1,6 @@
 This page addresses the most common technical issues that users have faced in getting set up with Corda. If you are facing an issue that is not covered here, please reach out on our [Slack channel](https://slack.corda.net/) or the [forum](https://discourse.corda.net/).
 
-## Building on the master branch
+## Make sure you're building on a milestone release
 
 When you clone the corda or cordapp-template repos, they will default to the `master` branch. The `master` branch is being continuously developed upon, and its features will not necessarily be in line with the state of Corda as described in the docs. The `master` branch of the CorDapp Template in particular will often break in response to changes in the main corda repo.
 
@@ -40,7 +40,7 @@ Gradle does not need to be installed to run the CorDapp template or the samples.
 **Unix**:
 `./gradlew TASKNAME`
 
-## Unresolved reference: javafx
+## "Unresolved reference: javafx"
 
 JavaFX is not bundled with OpenJDK, and you will need to install OpenJFX separately. If you are using OpenJDK and get an 'Unresolved reference: javafx' error:
 
