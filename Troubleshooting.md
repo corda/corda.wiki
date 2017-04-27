@@ -70,3 +70,15 @@ and maybe:
 ## “xterm: command not found”
 
 Install xterm, which is required to run the samples.
+
+## Exception: no transaction in context
+
+If you see this exception when running and testing your flows, it is typically due to a missing `@Suspendable` somewhere in your flow code.  We intend to try and make the error message more indicate of this and point you to this documentation.
+
+See the documentation on this [in the Corda documentation here](https://docs.corda.net/flow-state-machines.html?highlight=suspendable#suspendable-functions).
+
+To help with locating the missing `@Suspendable`, it helps to run the JVM running the node with the following command line option `-Dco.paralleluniverse.fibers.verifyInstrumentation=true` which will highlight with markers the methods or call sites that need annotation.
+
+Also see **Troubleshooting Intro** [in the Quasar documentation here](http://docs.paralleluniverse.co/quasar/)
+
+We will also include documentation/discussion of this in [Discourse](https://discourse.corda.net/t/exception-no-transaction-in-context/1077)
