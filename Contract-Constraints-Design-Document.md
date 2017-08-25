@@ -19,13 +19,17 @@ In terms of data structures this would look like;
     }
     
     interface ContractState {
-		val constraint: AttachmentConstraint
-		val contract: Class<Contract>
-	}
+        val constraint: AttachmentConstraint
+        val contract: Class<Contract>
+    }
     
     class AttachmentHashConstraint(val hashes: OrderedSet<SecureHash>): AttachmentConstraint
     class AttachmentIdentityConstraint(val identities: OrderedSet<X500Name>): AttachmentConstraint
     // Plus any other variations. Easy to extend further.
+
+The AttachmentConstraint and SignedAttachment will be components in the merkle tree, the constraint will not be visible if the state is private.
+
+These constraints will be added automatically based on the contract used on the state, while allowing the ability to override the default automatic constraint if needed.
 
 ## Attachment loading
 
@@ -74,6 +78,4 @@ the list of attachment hashes provided and the attachment rejected if the constr
 
 ## Questions
 
-1. Should SignedAttachment and constraint be components on the Merkle tree - YES
-2. Should attachment constraint be visible if state is hidden - NO
 3. Automatic constraints? YES - hash and signature if exists 
