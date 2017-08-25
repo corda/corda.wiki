@@ -1,5 +1,3 @@
-# Contract Constraints:
-
 ## Constraints API
 
 **Goal**: Constrain which contract-code-containing attachments can be used with a given state
