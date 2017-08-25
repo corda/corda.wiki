@@ -13,7 +13,7 @@
 In terms of data structures this would look like;
 
     interface SignedJarAttachment: Attachment {
-        val signature: TransactionSignature
+        val signature: JarAttachmentSignature
     }
     
     interface AttachmentConstraint {
