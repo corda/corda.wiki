@@ -12,7 +12,9 @@
 	
 In terms of data structures this would look like;
 
-    interface SignedAttachment: Attachment
+    interface SignedJarAttachment: Attachment {
+        val signature: TransactionSignature
+    }
     
     interface AttachmentConstraint {
         fun isSatisfiedBy(val attachments: List<SignedAttachment>): Boolean
