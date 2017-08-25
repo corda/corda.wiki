@@ -75,7 +75,3 @@ the list of attachment hashes provided and the attachment rejected if the constr
 6. Load contract by usual app classloader leaving an obvious place to replace with the in-sandbox verification and attachment classloader
 7. Cordapp loader (mostly complete)
 8. Add build step to sign cordapp JAR in gradle
-
-## Questions
-
-3. Automatic constraints? YES - hash and signature if exists 
