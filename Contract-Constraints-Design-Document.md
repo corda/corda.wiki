@@ -9,6 +9,7 @@
 * For ease of development/demos/etc an always true constraint can be used
 * A host classpath constraint can be used for testing
 * Types of constraints are hash of the attachment or X.500 name
+* Contracts will be classloaded by their class name and constructed during verify, a side effect of which is that contracts now must have a default constructor to be valid.
 	
 In terms of data structures this would look like;
 
@@ -22,7 +23,7 @@ In terms of data structures this would look like;
     
     interface ContractState {
         val constraint: AttachmentConstraint
-        val contract: Class<Contract>
+        val contract: String // Representing the class name of the contract (may end up being a data class for extensibility)
     }
     
     class AttachmentHashConstraint(val hashes: OrderedSet<SecureHash>): AttachmentConstraint
