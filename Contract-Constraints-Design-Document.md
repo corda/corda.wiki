@@ -22,8 +22,13 @@ In terms of data structures this would look like;
     }
     
     interface ContractState {
-        val constraint: AttachmentConstraint
         val contract: String // Representing the class name of the contract (may end up being a data class for extensibility)
+        ...
+    }
+
+    data class TransactionState {
+        val constraint: AttachmentConstraint 
+        ...
     }
     
     class AttachmentHashConstraint(val hashes: OrderedSet<SecureHash>): AttachmentConstraint
