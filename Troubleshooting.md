@@ -79,6 +79,8 @@ See the documentation on this [in the Corda documentation here](https://docs.cor
 
 To help with locating the missing `@Suspendable`, it helps to run the JVM running the node with the following command line option `-Dco.paralleluniverse.fibers.verifyInstrumentation=true` which will highlight with markers the methods or call sites that need annotation.
 
+This issue might also happen if you are using [Exposed](https://github.com/JetBrains/Exposed), within a `@Suspendable` flow. This is because Corda Flows also use Exposed to persist their state and the latter transaction might overwrite the one used by a flow for state persistence. To avoid this you could either consider using some other ORM or to follow this [link](https://github.com/JetBrains/Exposed/issues/93) for more information and possible workarounds.
+
 Also see **Troubleshooting Intro** [in the Quasar documentation here](http://docs.paralleluniverse.co/quasar/)
 
 We will also include documentation/discussion of this in [Discourse](https://discourse.corda.net/t/exception-no-transaction-in-context/1077)
