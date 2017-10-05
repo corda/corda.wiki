@@ -33,10 +33,58 @@ The ``CordappProviderImpl`` will now need to load the node configuration and par
 
 This does not belong on the ``Cordapp`` object because the ``Cordapp`` is a representation of the cordapp JAR, the ``CordappContext`` is a representation of metadata about that cordapp that can change per runtime. 
 
-The namespacing will require some way to identify cordapps that is friendly to node operators and also identifies the cordapp. Using the name of the application JAR would be a first potential option because it is a) unique by default, b) versioned. Though this may result in unfriendly names so this could be override by the cordapp name (which is intended to be unique) and the version from a manifest file - but this work has yet to be done. For now a first implementation would be to use the JAR name
+The namespacing will require some way to identify cordapps that is friendly to node operators and also identifies the cordapp. Using the name of the application JAR would be a first potential option because it is a) unique by default, b) versioned. Though this may result in unfriendly names so this could be override by the cordapp name (which is intended to be unique) and the version from a manifest file - but this work has yet to be done. Names, as proposed here, would be in the form of maven coordinates, which would be enforced. This would ensure uniqueness per cordapp and version. These coordinates are standard for JVM projects due to a sginificant amount of tooling requiring such coordinates (eg; Artifactory, gradle, maven, etc).
 
-If cordapps are allowed to specify which configuration block to use this opens up the option to share configs between cordapp versions but _also_ allows cordapps to read the configuration of other cordapps. This may not be desirable. For this reason the configuration block should be written into the cordapp JAR to ensure it cannot be trivially changed. This leads to the conclusion that a cordapp manifest file needs to exist. 
+Typesafe allows for substitution of variables within the same configuration which will partially mitigate the repetition caused by cordapps having a config section each, but this alone is unlikely to be enough. Instead there will be an optional shared cordapp config block that will be applied to all config sections. 
+
+The structure of the new node.conf after this will be;
+
+    ... standard corda node config
+    "cordapps": {
+        "net.corda:finance:1.0": {
+            "default_currency": "GBP"
+        }   
+    }
+    "cordapp_shared": {
+        "notary": "A_NOTARY_NAME"   
+    }
+
+### Cordapp naming and versioning
+
+As mentioned above the maven coordinates scheme is being suggested due to it's prevalence and that most applications already have a coordinates. This would also allow us to encode the version and name into one field and parse it at runtime. An alternative would be to specify each individually.
+
+This name would be stored in a manifest file within the JAR in META-INF (as is standard for metadata). This would be separate to the main manifest file to avoid overloading the meaning of the main manifest file. It has the purpose of holding meta data about running the application on the JVM. A new cordapp.mf file would be created that specifies the name/coordinates and in future iterations, the lowest and target versions of Corda, and potentially any other metadata about the cordapp.
+
+This would look like;
+
+    META-INF/cordapp.mf
+    
+    Name: net.corda:finance:1.0
+    Target-Version: 1.0
+    Minimum-Version: 1.0
+
+To keep things simple our gradle plugin called "Cordformation" (soon to be split into two plugins) will generate this file automatically for a cordapp. 
+
+## Testing
+
+This feature will be tested via unit and integration tests. I propose;
+
+* Test the manifest feature in a suite of unit tests covering all cases
+* Test the config loading in unit tests (to test the overriding logic)
+* Test the config loading in integrationTests during a flow to demonstrate it working as intended
+
+## Extensions
+
+* Per cordapp config files that override the node.conf
+* better shared config support (perhaps via a third block which cordapps can request to read)
+* Config sourced from the cordapp JAR that is the base/defaults of the config the cordapp receives.
 
 ## Work Required
 
-// TODO: The rest of this document
+1. Split out cordapp related code from cordformation into cordapp plugin
+2. Update cordapp plugin to auto generate and add the manifest file to cordapps as they are built
+3. Load the field via the CordappLoader
+4. Add the field to the Cordapp (group:name and version separately)
+5. Add a Config field to the CordappContext
+6. Load the shared block into all cordapp configs in the CordappProvider
+7. Load the individual cordapp config into the CordappProvider
