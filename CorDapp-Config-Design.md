@@ -51,6 +51,16 @@ The structure of the new node.conf after this will be;
         "notary": "A_NOTARY_NAME"   
     }
 
+### Config hierarchy 
+
+Even though we will be initially including one of the configuration sources initially there will be a hierachy of config overriding as an end goal;
+
+1. Hard coded config in the cordapp JAR
+2. Shared config
+3. Node.conf cordapp block
+4. Per cordapp config file
+5. Database overrides (not mentioned else where but including to ensure the design is consistent if added later)
+
 ### Cordapp naming and versioning
 
 As mentioned above the maven coordinates scheme is being suggested due to it's prevalence and that most applications already have a coordinates. This would also allow us to encode the version and name into one field and parse it at runtime. An alternative would be to specify each individually.
