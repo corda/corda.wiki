@@ -4,6 +4,8 @@ Cordapps often require configuration, for example to decide which notary to sele
 
 * Extend the configuration system to allow cordapp specific blocks of configuration in node.conf.
 * Provide access to this configuration when in an app context.
+* Add a cordapp manifest file.
+* Clarify the cordapp naming scheme.
 
 ## Non-goals
 
