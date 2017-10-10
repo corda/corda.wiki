@@ -2,15 +2,10 @@ Cordapps often require configuration, for example to decide which notary to sele
 
 ## Goals
 
-* Extend the configuration system to allow cordapp specific blocks of configuration in node.conf.
+* Add per cordapp config files
 * Provide access to this configuration when in an app context.
 * Add a cordapp manifest file.
 * Clarify the cordapp naming scheme.
-
-## Non-goals
-
-* Provide a per-cordapp config file
-* Provide a database override option
 
 ## Background
 
@@ -37,29 +32,15 @@ This does not belong on the ``Cordapp`` object because the ``Cordapp`` is a repr
 
 The namespacing will require some way to identify cordapps that is friendly to node operators and also identifies the cordapp. Using the name of the application JAR would be a first potential option because it is a) unique by default, b) versioned. Though this may result in unfriendly names so this could be override by the cordapp name (which is intended to be unique) and the version from a manifest file - but this work has yet to be done. Names, as proposed here, would be in the form of maven coordinates, which would be enforced. This would ensure uniqueness per cordapp and version. These coordinates are standard for JVM projects due to a sginificant amount of tooling requiring such coordinates (eg; Artifactory, gradle, maven, etc).
 
-Typesafe allows for substitution of variables within the same configuration which will partially mitigate the repetition caused by cordapps having a config section each, but this alone is unlikely to be enough. Instead there will be an optional shared cordapp config block that will be applied to all config sections. 
-
-The structure of the new node.conf after this will be;
-
-    ... standard corda node config
-    "cordapps": {
-        "net.corda:finance:1.0": {
-            "default_currency": "GBP"
-        }   
-    }
-    "cordapp_shared": {
-        "notary": "A_NOTARY_NAME"   
-    }
+Typesafe allows for substitution of variables within the same configuration which will partially mitigate the repetition caused by cordapps having a config section each, but this alone is unlikely to be enough.
 
 ### Config hierarchy 
 
 Even though we will be initially including one of the configuration sources initially there will be a hierachy of config overriding as an end goal;
 
 1. Hard coded config in the cordapp JAR
-2. Shared config
-3. Node.conf cordapp block
-4. Per cordapp config file
-5. Database overrides (not mentioned else where but including to ensure the design is consistent if added later)
+2. Per cordapp config file
+3. Database overrides (not mentioned else where but including to ensure the design is consistent if added later)
 
 ### Cordapp naming and versioning
 
