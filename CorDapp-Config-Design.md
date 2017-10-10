@@ -68,8 +68,6 @@ This feature will be tested via unit and integration tests. I propose;
 
 ## Extensions
 
-* Per cordapp config files that override the node.conf
-* better shared config support (perhaps via a third block which cordapps can request to read)
 * Config sourced from the cordapp JAR that is the base/defaults of the config the cordapp receives.
 
 ## Work Required
@@ -79,5 +77,4 @@ This feature will be tested via unit and integration tests. I propose;
 3. Load the field via the CordappLoader
 4. Add the field to the Cordapp (group:name and version separately)
 5. Add a Config field to the CordappContext
-6. Load the shared block into all cordapp configs in the CordappProvider
-7. Load the individual cordapp config into the CordappProvider
+6. Load the individual cordapp config into the CordappProvider
