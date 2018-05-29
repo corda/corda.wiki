@@ -1,6 +1,6 @@
 We're always looking for open-source CorDapps showcasing Corda features and design patterns.
 
-If you're looking for inspiration, here's a list of CorDapp ideas we think would be interesting. Feel free to build one of these - or anything else you have in mind - and send it to us for inclusion on https://www.corda.net/samples/.
+If you're looking for inspiration, here's a list of interesting CorDapp ideas. Feel free to build one of these - or anything else you have in mind - and send it to us for inclusion on https://www.corda.net/samples/.
 
 If you hit a wall, reach out on the `#contributing` channel on the Corda Slack (http://slack.corda.net/).
 
