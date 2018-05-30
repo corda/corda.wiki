@@ -1,10 +1,14 @@
-We're always looking for open-source CorDapps showcasing Corda features and design patterns.
+We're always looking for contributions to Corda, whether it's new features, bug fixes, refactors or open-source CorDapps.
 
-If you're looking for inspiration, here's a list of CorDapp ideas. Feel free to build one of these - or anything else you have in mind! - and send it to us for inclusion on our [code page](https://www.corda.net/samples/).
+If you're looking for inspiration, here's a list of ideas for features and CorDapps. Feel free to build one of these - or anything else you have in mind! - and include it in the Corda open-source project. If it's a feature, you'll need to PR it back in by following the [contributing instructions](https://docs.corda.net/contributing.html). If it's a CorDapp, send it to us for inclusion on our [code page](https://www.corda.net/samples/).
 
 If you hit a wall, reach out on the `#contributing` channel on the [Corda Slack](http://slack.corda.net/).
 
-### Ideas
+### Feature ideas
+
+* **Case-insensitive vault queries**: The ability to query states from the node's vault in a case-insensitive way. See this [StackOverflow example](https://stackoverflow.com/questions/50600931/how-to-query-based-on-a-field-but-ignorecase-using-querycriteriautils)
+
+### CorDapp ideas
 
 * **Queryable states**: `ContractState`s can implement the `QueryableState` interface. This interface defines how the states are stored in the node's vault, and allow the states to be queried more effectively (see the [persistence API docs](https://docs.corda.net/api-persistence.html)). This CorDapp would be similar to the [IOUState](https://github.com/corda/cordapp-example/blob/release-V3/kotlin-source/src/main/kotlin/com/example/state/IOUState.kt), but would be simpler and would provide examples of querying the vault based on these attributes via both the `ServiceHub` and `CordaRPCOps`
 * **Notary-change transactions**: All inputs to a Corda transaction must point to the same notary (see the [list of built-in flows](https://docs.corda.net/api-flows.html#built-in-subflows)). If they do not, they must first be repointed to share a notary using a notary-change transaction. This CorDapp would create a network with two notaries, and provide a flow to easily repoint an input from one notary to another
