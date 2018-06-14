@@ -9,6 +9,7 @@ If you hit a wall, reach out on the `#contributing` channel on the [Corda Slack]
 ### Feature ideas
 
 * **Case-insensitive vault queries**: The ability to query states from the node's vault in a case-insensitive way. See this [StackOverflow example](https://stackoverflow.com/questions/50600931/how-to-query-based-on-a-field-but-ignorecase-using-querycriteriautils)
+* **Extend Dockerform**: Extend the [Dockerform task](https://docs.corda.net/head/generating-a-node.html#the-dockerform-task) to support the `sshdPort` configuration option (supported by regular Cordform), allowing the node shell to be enabled on the Dockerised node
 
 ### CorDapp ideas
 
