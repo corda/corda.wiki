@@ -13,7 +13,7 @@ If you hit a wall, reach out on the `#contributing` channel on the [Corda Slack]
 
 ### CorDapp ideas
 
-* **Maven template**: Apache Maven allows developers to get real control over the build process in a way that scales. Challenge yourself to build a CorDapp that uses Apache Maven as its build system. 
+* **Maven template**: Apache Maven allows developers to take real control over the build process in a way that scales. Challenge yourself to build a CorDapp that uses Apache Maven as its build system. 
 * **Eclipse template**: Eclipse is the world’s most popular IDE for Java developers, you can enable millions of developers use their favourite tools through a version of the CorDapp template set up for Eclipse development.
 * **Python or Ruby webserver in Graal**: GraalVM is an exciting tool that is an extension of the Java virtual machine to support more languages and execution modes. Be the first to lay the foundation for Python or Ruby developers to build frontends on top of Corda nodes without the need for the CordaRPCOps library by using GraalVM. Checkout a powerful Node.js example [here!](https://github.com/nitesh7sid/cordapp-example-nodejs-server-graalvm)
 * **Queryable states**: By letting the `ContractState` implement the `Queryable` interface, a Corda node’s vault can become SQL queryable with any JDBC friendly database in the world. Corda is the first of its kind to grant this feature. To illustrate the power of an RDBMS running on a distributed ledger why not build a Cordapp, similar to the [IOUState](https://github.com/corda/cordapp-example/blob/release-V3/kotlin-source/src/main/kotlin/com/example/state/IOUState.kt), but simpler providing examples of querying the vault based on State attributes via both the `ServiceHub` and `CordaRPCOps`
