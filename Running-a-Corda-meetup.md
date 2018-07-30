@@ -1,6 +1,8 @@
-This page lists materials of interest to Corda meetup organisers. Feel free to re-use these materials for your own Corda meetup.
+# Materials
 
-All the presentations can be downloaded [here](https://r3share.mohso.com/fl/TglGE7Xq9v). The password is `aheF2WtV`.
+Here is a curated list of presentations and other materials that you can re-use for your own Corda meetups.
+
+All the presentations can be downloaded [here](https://r3share.mohso.com/fl/TglGE7Xq9v) using the password `aheF2WtV`.
 
 | Title  | Description | Filename | 
 | - | - | - |
