@@ -1,10 +1,6 @@
 We are always supportive of the creation of new Corda meetup groups. These groups, led by Corda enthusiasts who have real experience working with Corda and using it to solve business problems, often grow to become a focal point for the local Corda community.
 
-## R3 support
-
-There are many ways R3 can support your local Corda meetup.
-
-### Materials
+## Materials
 
 Here is a curated list of presentations and other materials that you can re-use for your own Corda meetups.
 
@@ -17,6 +13,10 @@ All the presentations can be downloaded [here](https://r3share.mohso.com/fl/TglG
 | Corda - Architectural Deep-Dive | An intro to the components of Corda's architecture | `corda_meetup_deck_architecture` |
 | Running a CorDapp | Have the attendees run a CorDapp | `corda_meetup_deck_running_a_cordapp` |
 | Corda bootcamp | A one-day Corda training course for Java devs | Available [here](https://www.youtube.com/playlist?list=PLi1PppB3-YrVq5Qy_RM9Qidq0eh-nL11N). |
+
+## R3 support
+
+There are many ways R3 can support your local Corda meetup.
 
 ### Introductions to speakers
 
