@@ -1,4 +1,4 @@
-We are always supportive of the creation of new Corda meetup groups. These groups, led by Corda enthusiasts who have real experience working with Corda and using it to solve business problems, often grow to become a focal point for the local Corda community.
+We are always supportive of the creation of new Corda meetup groups. These groups, led by Corda enthusiasts, often grow to become a focal point for the local Corda community.
 
 ## Materials
 
