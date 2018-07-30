@@ -23,3 +23,5 @@ All the presentations can be downloaded [here](https://r3share.mohso.com/fl/TglG
 R3 can leverage its large network of members and partners to provide speakers with experience on Corda. Please reach out at _devrel at r3 dot com_ to be put in touch with suitable candidates.
 
 ### Swag
+
+R3 can send out swag on request - stickers, badges, yo-yos. Again, please reach out at _devrel at r3 dot com_ with your requirements.
