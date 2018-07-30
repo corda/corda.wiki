@@ -25,3 +25,10 @@ R3 can leverage its large network of members and partners to provide speakers wi
 ### Swag
 
 R3 can send out swag on request - stickers, badges, yo-yos. Again, please reach out at _devrel at r3 dot com_ with your requirements.
+
+### Marketing
+
+We can market your meetup announcements by:
+
+* Retweeting them from our Twitter handle, @Cordablockchain
+* Posting them in the #announcements channel of the Corda Slack
