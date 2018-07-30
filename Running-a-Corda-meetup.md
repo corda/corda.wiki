@@ -1,4 +1,4 @@
-We are always supportive of the creation of new Corda meetup groups. These groups often grow to become a focal point for the local Corda community.
+We are always supportive of the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community.
 
 ## Materials
 
