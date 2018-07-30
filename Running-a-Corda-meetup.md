@@ -1,4 +1,4 @@
-We are always supportive of the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community.
+Looking to start your own Corda meetup? We are always supportive of the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community.
 
 ## Materials
 
