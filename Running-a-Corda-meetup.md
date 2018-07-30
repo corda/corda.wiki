@@ -28,7 +28,7 @@ R3 can send out swag on request - stickers, badges, yo-yos. Again, please reach 
 
 ### Marketing
 
-We can market your meetup announcements by:
+We can market your meetup by:
 
-* Retweeting them from our Twitter handle, @Cordablockchain
-* Posting them in the #announcements channel of the Corda Slack
+* Retweeting any announcements from our Twitter handle, @Cordablockchain
+* Posting any announcements in the #announcements channel of the Corda Slack
