@@ -1,4 +1,4 @@
-Looking to start your own Corda meetup? We are always supportive of the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community!
+Looking to start your own Corda meetup? We regularly support the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community!
 
 If you're interested, take a look at the reusable materials below, and drop us a message at _devrel at r3 dot com_ to discuss next steps.
 
