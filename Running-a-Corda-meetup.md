@@ -1,8 +1,19 @@
-Looking to start your own Corda meetup? We regularly support the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community!
+Are you interested in starting your own Corda meetup? This page describes the process for starting a new Corda meetup. We regularly support the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community!
 
-If you're interested, please take a look at the following Wiki page, then [get in touch](mailto:devrel@r3.com) to discuss next steps.
+If you have any questions or want to take the next steps in starting your Corda meetup, please [get in touch](mailto:devrel@r3.com).
 
-## Materials
+## How do I become a Corda meetup organiser?
+
+Read this Wiki page, then [get in touch](mailto:devrel@r3.com) to see how we can support you in terms of:
+
+* Content
+* Speakers
+* Swag
+* Marketing
+
+## Meetup content
+
+### Reusable materials
 
 Here is a curated list of presentations and other materials that you can re-use for your own Corda meetups.
 
@@ -16,13 +27,13 @@ All the presentations can be downloaded [here](https://r3share.mohso.com/fl/TglG
 | Running a CorDapp | Have the attendees run a CorDapp | `corda_meetup_deck_running_a_cordapp` |
 | Corda bootcamp | A one-day Corda training course for Java devs | Available [here](https://www.youtube.com/playlist?list=PLi1PppB3-YrVq5Qy_RM9Qidq0eh-nL11N). |
 
-## Introductions to speakers
+### Introductions to local speakers
 
 We can leverage Corda's large network of members and partners to provide speakers with experience on Corda. Please get in touch to see if there are any suitable speakers in your area.
 
 ## Swag
 
-We can send out swag on request - stickers, badges, yo-yos. Again, please get in touch with your requirements.
+We send out free swag to Corda meetup organisers on request (stickers, badges, yo-yos...). Again, please get in touch with your requirements.
 
 ## Marketing
 
