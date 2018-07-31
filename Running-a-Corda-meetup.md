@@ -11,9 +11,9 @@ Read this Wiki page, then [get in touch](mailto:devrel@r3.com) to see how we can
 * Swag
 * Marketing
 
-## Meetup content
+## Supporting Corda meetup organisers
 
-### Reusable materials
+### Reusable content
 
 Here is a curated list of presentations and other materials that you can re-use for your own Corda meetups.
 
@@ -31,13 +31,17 @@ All the presentations can be downloaded [here](https://r3share.mohso.com/fl/TglG
 
 We can leverage Corda's large network of members and partners to provide speakers with experience on Corda. Please get in touch to see if there are any suitable speakers in your area.
 
-## Swag
+### Swag
 
 We send out free swag to Corda meetup organisers on request (stickers, badges, yo-yos...). Again, please get in touch with your requirements.
 
-## Marketing
+### Marketing
 
 We can market your meetup by:
 
 * Retweeting any announcements from our Twitter handle, @Cordablockchain
 * Posting any announcements in the #announcements channel of the Corda Slack
+
+## Logos
+
+Please [get in touch](mailto:devrel@r3.com) to request the official Corda logo for your meetup announcements and presentations.
