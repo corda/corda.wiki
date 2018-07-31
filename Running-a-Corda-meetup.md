@@ -12,7 +12,7 @@ Read this Wiki page, then [get in touch](mailto:devrel@r3.com) to see how we can
 * Marketing
 * Logos
 
-## Supporting Corda meetup organisers
+## What support can you offer me as a Corda meetup organiser?
 
 ### Reusable content
 
