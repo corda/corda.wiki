@@ -1,6 +1,6 @@
 ## Website
 
-* [www.corda.net](https://www.corda.net/)
+* [Corda.net](https://www.corda.net/)
 
 ## Documentation
 
