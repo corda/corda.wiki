@@ -8,6 +8,7 @@
 
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/corda)
 * [Slack](http://slack.corda.net/)
+* [Samples](http://www.corda.net/develop/samples.html)
 
 ## Follow us
 
