@@ -1,4 +1,4 @@
-Corda is the open-source blockchain for business.
+Corda is the open-source blockchain for business. Visit [Corda.net](https://www.corda.net/) to find out more!
 
 ## Pages
 
