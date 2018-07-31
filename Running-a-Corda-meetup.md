@@ -1,6 +1,6 @@
 Looking to start your own Corda meetup? We regularly support the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community!
 
-If you're interested, please take a look at the following Wiki page, then drop us a message at _devrel at r3 dot com_ to discuss next steps.
+If you're interested, please take a look at the following Wiki page, then [get in touch](mailto:devrel@r3.com) to discuss next steps.
 
 ## Materials
 
@@ -16,19 +16,15 @@ All the presentations can be downloaded [here](https://r3share.mohso.com/fl/TglG
 | Running a CorDapp | Have the attendees run a CorDapp | `corda_meetup_deck_running_a_cordapp` |
 | Corda bootcamp | A one-day Corda training course for Java devs | Available [here](https://www.youtube.com/playlist?list=PLi1PppB3-YrVq5Qy_RM9Qidq0eh-nL11N). |
 
-## How we can help
+## Introductions to speakers
 
-There are many ways we can help support your local Corda meetup.
+We can leverage Corda's large network of members and partners to provide speakers with experience on Corda. Please get in touch to see if there are any suitable speakers in your area.
 
-### Introductions to speakers
+## Swag
 
-We can leverage Corda's large network of members and partners to provide speakers with experience on Corda. Please reach out at _devrel at r3 dot com_ to be put in touch with suitable candidates.
+We can send out swag on request - stickers, badges, yo-yos. Again, please get in touch with your requirements.
 
-### Swag
-
-We can send out swag on request - stickers, badges, yo-yos. Again, please reach out at _devrel at r3 dot com_ with your requirements.
-
-### Marketing
+## Marketing
 
 We can market your meetup by:
 
