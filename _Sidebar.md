@@ -1,6 +1,7 @@
 ## Design Documents
 
-[Technical Whitepaper](https://docs.corda.net/_static/corda-technical-whitepaper.pdf)
+* [Corda Platform Whitepaper](https://www.corda.net/content/corda-platform-whitepaper.pdf)
+* [Corda Technical Whitepaper](https://www.corda.net/content/corda-technical-whitepaper.pdf)
 
 ## Technical support
 
