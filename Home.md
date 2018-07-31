@@ -1,5 +1,7 @@
-Welcome to the Corda Wiki!
+Welcome to the Corda Wiki! Corda is the open-source blockchain for business.
 
-If you're new to Corda, you can read more about the platform on [the Corda docsite](https://docs.corda.net).
+## Pages
 
-Help can also be found via our [Stack Overflow tag](https://stackoverflow.com/questions/tagged/corda) or on our [Slack channel](https://slack.corda.net/).
+* [Corda Science Projects](https://github.com/corda/corda/wiki/Corda-Science-Projects)
+* [Running a Corda meetup](https://github.com/corda/corda/wiki/Running-a-Corda-meetup)
+* [Corda's open-source approach](https://github.com/corda/corda/wiki/Corda's-open-source-approach)
