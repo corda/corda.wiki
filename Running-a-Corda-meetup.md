@@ -9,7 +9,7 @@ If you have any questions or want to take the next steps in starting your Corda 
 * [How often should I schedule a meetup?](#how-often-should-i-schedule-a-meetup)
 * [Is there any content I can reuse for my meetups?](#is-there-any-content-i-can-reuse-for-my-meetups)
 * [Can you help me find local Corda speakers for my meetups?](#can-you-help-me-find-local-corda-speakers-for-my-meetups)
-* [As a Corda meetup organiser, can you send me and my attendees any swag?](#as-a-corda-meetup-organiser-can-you-send-me-and-my-attendees-any-swag)
+* [As a Corda meetup organiser, can you send me any swag?](#as-a-corda-meetup-organiser-can-you-send-me-any-swag)
 * [Can you help me promote my Corda meetup?](#can-you-help-me-promote-my-corda-meetup)
 * [Can I re-use the Corda logo?](#can-i-re-use-the-corda-logo)
 
@@ -54,7 +54,7 @@ All the presentations can be downloaded [here](https://r3share.mohso.com/fl/TglG
 
 Yes. We can leverage Corda's large network of members and partners to provide speakers with experience on Corda. Please get in touch to see if there are any suitable speakers in your area.
 
-## As a Corda meetup organiser, can you send me and my attendees any swag?
+## As a Corda meetup organiser, can you send me any swag?
 
 Yes. We send out free swag to Corda meetup organisers on request (stickers, badges, yo-yos...). Again, please get in touch with your requirements.
 
