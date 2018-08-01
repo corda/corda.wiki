@@ -23,6 +23,7 @@ If you have any questions or want to take the next steps in starting your Corda 
 ## How do I run my first Corda meetup?
 
 1. Schedule a meetup
+   * You should announce the meetup as far in advance as possible, ideally over a month beforehand
 2. [Let us know](mailto:devrel@r3.com) so we can help you promote it
 3. If you like, [get in touch](mailto:devrel@r3.com) afterwards to let us know what worked, what didn't, and share pics
 
