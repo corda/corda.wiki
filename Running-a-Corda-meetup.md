@@ -25,7 +25,7 @@ We've found that planning a meetup every two months is ideal. Shorter gaps can c
 
 If you do want to run more frequent events, consider:
 
-* Splitting the meetups by theme (beginner vs. intermediate/advanced, business vs. technical users)
+* Splitting the meetups by theme (beginner vs. intermediate/advanced, business vs. technical)
 * Running a sequence of events with the same attendees, such as a hackathon or bootcamp
 
 ## Is there any content I can reuse for my meetups?
