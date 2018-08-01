@@ -2,11 +2,10 @@
 
 * [How do I become a Corda meetup organiser?](#how-do-i-become-a-corda-meetup-organiser)
 * [How often should I schedule the meetups?](#how-often-should-i-schedule-the-meetups)
-* [What support can you offer me as a Corda meetup organiser?](#what-support-can-you-offer-me-as-a-corda-meetup-organiser)
-  * [Reusable content](#reusable-content)
-  * [Introductions to local speakers](#introductions-to-local-speakers)
-  * [Swag](#swag)
-  * [Marketing](#marketing)
+* [Is there any content I can reuse for my meetups?](#is-there-any-content-i-can-reuse-for-my-meetups)
+* [Can you help me find local Corda speakers for my meetups?](#can-you-help-me-find-local-corda-speakers-for-my-meetups)
+* [As a Corda meetup organiser, can you send me and my attendees any swag?](#as-a-corda-meetup-organiser-can-you-send-me-and-my-attendees-any-swag)
+* [Can you help me promote my Corda meetup?](#can-you-help-me-promote-my-corda-meetup)
 * [Can I re-use the Corda logo?](#can-i-re-use-the-corda-logo)
 
 Interested in starting your own Corda meetup? This page describes the process for starting a new Corda meetup. We regularly support the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community!
@@ -16,7 +15,7 @@ If you have any questions or want to take the next steps in starting your Corda 
 ## How do I become a Corda meetup organiser?
 
 1. Read this Wiki page
-2. [Get in touch](mailto:devrel@r3.com) to see how we can support you (see [What support can you offer me as a Corda meetup organiser?](#what-support-can-you-offer-me-as-a-corda-meetup-organiser), below)
+2. [Get in touch](mailto:devrel@r3.com) to see how we can support you
 3. Create a Corda meetup on [meetup.com](https://www.meetup.com/) or similar (examples: [London](https://www.meetup.com/London-Corda-Meetup/), [NYC](https://www.meetup.com/New-York-Corda-Meetup/))
    * Unfortunately, only R3-led meetups can be listed in the [Corda meetup organisation](https://www.meetup.com/pro/corda/)
 
@@ -29,11 +28,9 @@ If you do want to run more frequent events, consider:
 * Splitting the meetups by theme (beginner vs. intermediate/advanced, business vs. technical users)
 * Running a sequence of events with the same attendees, such as a hackathon or bootcamp
 
-## What support can you offer me as a Corda meetup organiser?
+## Is there any content I can reuse for my meetups?
 
-### Reusable content
-
-Here is a curated list of presentations and other materials that you can re-use for your own Corda meetups.
+Yes. Here is a curated list of presentations and other materials that you can re-use for your own Corda meetups.
 
 All the presentations can be downloaded [here](https://r3share.mohso.com/fl/TglGE7Xq9v) using the password `aheF2WtV`.
 
@@ -45,17 +42,17 @@ All the presentations can be downloaded [here](https://r3share.mohso.com/fl/TglG
 | Running a CorDapp | Have the attendees run a CorDapp | `corda_meetup_deck_running_a_cordapp` |
 | Corda bootcamp | A one-day Corda training course for Java devs | Available [here](https://www.youtube.com/playlist?list=PLi1PppB3-YrVq5Qy_RM9Qidq0eh-nL11N). |
 
-### Introductions to local speakers
+## Can you help me find local Corda speakers for my meetups?
 
-We can leverage Corda's large network of members and partners to provide speakers with experience on Corda. Please get in touch to see if there are any suitable speakers in your area.
+Yes. We can leverage Corda's large network of members and partners to provide speakers with experience on Corda. Please get in touch to see if there are any suitable speakers in your area.
 
-### Swag
+## As a Corda meetup organiser, can you send me and my attendees any swag?
 
-We send out free swag to Corda meetup organisers on request (stickers, badges, yo-yos...). Again, please get in touch with your requirements.
+Yes. We send out free swag to Corda meetup organisers on request (stickers, badges, yo-yos...). Again, please get in touch with your requirements.
 
-### Marketing
+## Can you help me promote my Corda meetup?
 
-We can market your meetup by:
+Yes. We can promote your Corda meetup by:
 
 * Retweeting any announcements from our Twitter handle, @Cordablockchain
 * Posting any announcements in the #announcements channel of the Corda Slack
