@@ -1,3 +1,7 @@
+Interested in starting your own Corda meetup? This page describes the process for starting a new Corda meetup. We regularly support the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community!
+
+If you have any questions or want to take the next steps in starting your Corda meetup, please [get in touch](mailto:devrel@r3.com).
+
 ## Contents
 
 * [How do I become a Corda meetup organiser?](#how-do-i-become-a-corda-meetup-organiser)
@@ -8,10 +12,6 @@
 * [As a Corda meetup organiser, can you send me and my attendees any swag?](#as-a-corda-meetup-organiser-can-you-send-me-and-my-attendees-any-swag)
 * [Can you help me promote my Corda meetup?](#can-you-help-me-promote-my-corda-meetup)
 * [Can I re-use the Corda logo?](#can-i-re-use-the-corda-logo)
-
-Interested in starting your own Corda meetup? This page describes the process for starting a new Corda meetup. We regularly support the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community!
-
-If you have any questions or want to take the next steps in starting your Corda meetup, please [get in touch](mailto:devrel@r3.com).
 
 ## How do I become a Corda meetup organiser?
 
