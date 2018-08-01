@@ -1,4 +1,4 @@
-[test](#how-do-I-become-a-corda-meetup-organiser)
+[test](#how-do-i-become-a-corda-meetup-organiser)
 
 Are you interested in starting your own Corda meetup? This page describes the process for starting a new Corda meetup. We regularly support the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community!
 
