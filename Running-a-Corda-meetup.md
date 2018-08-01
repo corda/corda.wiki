@@ -1,6 +1,7 @@
 ## Contents
 
 * [How do I become a Corda meetup organiser?](#how-do-i-become-a-corda-meetup-organiser)
+* [How often should I schedule the meetups?](#how-often-should-i-schedule-the-meetups)
 * [What support can you offer me as a Corda meetup organiser?](#what-support-can-you-offer-me-as-a-corda-meetup-organiser)
   * [Reusable content](#reusable-content)
   * [Introductions to local speakers](#introductions-to-local-speakers)
@@ -18,6 +19,15 @@ If you have any questions or want to take the next steps in starting your Corda 
 2. [Get in touch](mailto:devrel@r3.com) to see how we can support you (see [What support can you offer me as a Corda meetup organiser?](#what-support-can-you-offer-me-as-a-corda-meetup-organiser), below)
 3. Create a Corda meetup on [meetup.com](https://www.meetup.com/) or similar (examples: [London](https://www.meetup.com/London-Corda-Meetup/), [NYC](https://www.meetup.com/New-York-Corda-Meetup/))
    * Unfortunately, only R3-led meetups can be listed in the [Corda meetup organisation](https://www.meetup.com/pro/corda/)
+
+## How often should I schedule a meetup?
+
+We've found that planning a meetup every two months is ideal. Shorter gaps can cause burn-out among attendees, while longer gaps can cause people to drift off.
+
+If you do want to run more frequent events, consider:
+
+* Splitting the meetups by theme (beginner vs. intermediate/advanced, business vs. technical users)
+* Running a sequence of events with the same attendees, such as a hackathon or bootcamp
 
 ## What support can you offer me as a Corda meetup organiser?
 
