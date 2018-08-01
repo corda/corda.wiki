@@ -1,6 +1,7 @@
 ## Contents
 
 * [How do I become a Corda meetup organiser?](#how-do-i-become-a-corda-meetup-organiser)
+* [How do I run my first Corda meetup?](#how-do-i-run-my-first-corda-meetup)
 * [How often should I schedule the meetups?](#how-often-should-i-schedule-the-meetups)
 * [Is there any content I can reuse for my meetups?](#is-there-any-content-i-can-reuse-for-my-meetups)
 * [Can you help me find local Corda speakers for my meetups?](#can-you-help-me-find-local-corda-speakers-for-my-meetups)
