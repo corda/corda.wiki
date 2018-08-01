@@ -24,6 +24,7 @@ If you have any questions or want to take the next steps in starting your Corda 
 
 1. Schedule a meetup
    * You should announce the meetup as far in advance as possible, ideally over a month beforehand
+   * Explain what your meetup will cover and what audience it is aimed at (e.g. non-technical blockchain beginners, developers with blockchain experience)
 2. [Let us know](mailto:devrel@r3.com) so we can help you promote it
 3. If you like, [get in touch](mailto:devrel@r3.com) afterwards to let us know what worked, what didn't, and share pics
 
@@ -33,7 +34,7 @@ We've found that planning a meetup every two months is ideal. Shorter gaps can c
 
 If you do want to run more frequent events, consider:
 
-* Splitting the meetups by theme (beginner vs. intermediate/advanced, business vs. technical)
+* Splitting the meetups by theme (e.g. beginner vs. intermediate/advanced, business vs. technical)
 * Running a sequence of events with the same attendees, such as a hackathon or bootcamp
 
 ## Is there any content I can reuse for my meetups?
