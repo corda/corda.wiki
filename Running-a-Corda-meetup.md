@@ -16,7 +16,7 @@ If you have any questions or want to take the next steps in starting your Corda 
 
 1. Read this Wiki page
 2. [Get in touch](mailto:devrel@r3.com) to see how we can support you (see [What support can you offer me as a Corda meetup organiser?](#what-support-can-you-offer-me-as-a-corda-meetup-organiser), below)
-3. Create a Corda meetup on meetup.com or similar ([example1](https://www.meetup.com/London-Corda-Meetup/), [example2](https://www.meetup.com/New-York-Corda-Meetup/))
+3. Create a Corda meetup on meetup.com or similar (examples: [London](https://www.meetup.com/London-Corda-Meetup/), [NYC](https://www.meetup.com/New-York-Corda-Meetup/))
    * Only R3-led meetups can be listed under the [Corda meetup organisation](https://www.meetup.com/pro/corda/)
 
 ## What support can you offer me as a Corda meetup organiser?
