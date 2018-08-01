@@ -20,7 +20,7 @@ If you have any questions or want to take the next steps in starting your Corda 
    * Unfortunately, only R3-led meetups can be listed in the [Corda meetup organisation](https://www.meetup.com/pro/corda/)
 4. Schedule a meetup
 5. [Let us know](mailto:devrel@r3.com) so we can help you promote it
-6. [Let us know](mailto:devrel@r3.com) afterwards to let us know what worked, what didn't, and share any pics
+6. If you like, [get in touch](mailto:devrel@r3.com) afterwards to let us know what worked, what didn't, and share any pics
 
 ## How often should I schedule a meetup?
 
