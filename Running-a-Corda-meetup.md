@@ -7,7 +7,7 @@ If you have any questions or want to take the next steps in starting your Corda 
 * [How do I become a Corda meetup organiser?](#how-do-i-become-a-corda-meetup-organiser)
 * [How do I run my first Corda meetup?](#how-do-i-run-my-first-corda-meetup)
 * [How often should I schedule a meetup?](#how-often-should-i-schedule-a-meetup)
-* [Is there any content I can reuse for my meetups?](#is-there-any-content-i-can-reuse-for-my-meetups)
+* [What should I cover in my meetups?](#what-should-i-cover-in-my-meetups)
 * [Can you help me find local Corda speakers for my meetups?](#can-you-help-me-find-local-corda-speakers-for-my-meetups)
 * [As a Corda meetup organiser, can you send me any swag?](#as-a-corda-meetup-organiser-can-you-send-me-any-swag)
 * [Can you help me promote my Corda meetup?](#can-you-help-me-promote-my-corda-meetup)
@@ -37,11 +37,11 @@ If you do want to run more frequent events, consider:
 * Splitting the meetups by theme (e.g. beginner vs. intermediate/advanced, business vs. technical)
 * Running a sequence of events with the same attendees, such as a hackathon or bootcamp
 
-## Is there any content I can reuse for my meetups?
+## What should I cover in my meetups?
 
-Yes. Here is a curated list of presentations and other materials that you can re-use for your own Corda meetups.
+Below is a curated list of presentations and other materials that you can re-use for your own Corda meetups.
 
-All the presentations can be downloaded [here](https://r3share.mohso.com/fl/TglGE7Xq9v) using the password `aheF2WtV`.
+All the presentations can be [downloaded](https://r3share.mohso.com/fl/TglGE7Xq9v) using the password `aheF2WtV`.
 
 | Title  | Description | Filename | 
 | - | - | - |
