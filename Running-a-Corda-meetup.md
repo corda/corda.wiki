@@ -10,7 +10,6 @@ Read this Wiki page, then [get in touch](mailto:devrel@r3.com) to see how we can
 * Speakers
 * Swag
 * Marketing
-* Logos
 
 ## What support can you offer me as a Corda meetup organiser?
 
@@ -43,6 +42,6 @@ We can market your meetup by:
 * Retweeting any announcements from our Twitter handle, @Cordablockchain
 * Posting any announcements in the #announcements channel of the Corda Slack
 
-### Logos
+## Can I re-use the Corda logo?
 
 Please [get in touch](mailto:devrel@r3.com) to request the official Corda logo for your meetup announcements and presentations.
