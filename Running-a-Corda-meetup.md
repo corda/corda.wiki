@@ -61,7 +61,7 @@ And here's a list of other topics you could cover:
 * **Corda challenges** - Get attendees to solve mini Corda programming challenges
 * **Corda hackathon**
 
-Remember that your Corda meetup is a great opportunity for other members of the local Corda community to speak as well. For example, it can be very powerful to hear a local Corda partner talk about the work they've done on Corda.
+Remember that your Corda meetup is a great opportunity for other members of the local Corda community to speak as well. For example, it can be very powerful to hear a local Corda partner talk about the problems they're solving using Corda.
 
 ## Can you help me find local Corda speakers for my meetups?
 
