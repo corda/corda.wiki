@@ -51,15 +51,15 @@ We have curated a list of presentations and other materials that you can re-use 
 
 And here's a list of other topics you could cover:
 
-* Corda update - An update on Corda happenings over the past quarter
-* Technical intro to Corda - An introduction to the unique elements of the Corda technology stack
-* Deep-dives on specific Corda use-cases - Deep-dives on how Corda addresses specific industry use-cases
-* Deep-dives on specific Corda features - Deep-dives on individual Corda features
-* Deep-dives on the design of a specific CorDapp - Deep-dives on how to design a CorDapp to solve a specific problem
-* Letter of Credit demo - A demo of a Letter of Credit application showcasing Corda's unique features
-* Coding a CorDapp in 30/45/60 minutes
-* Corda challenges - Get attendees to solve mini Corda programming challenges
-* Corda hackathon
+* **Corda update** - An update on Corda happenings over the past quarter
+* **Technical intro to Corda** - An introduction to the unique elements of the Corda technology stack
+* **Deep-dives on specific Corda use-cases** - Deep-dives on how Corda addresses specific industry use-cases
+* **Deep-dives on specific Corda features** - Deep-dives on individual Corda features
+* **Deep-dives on the design of a specific CorDapp** - Deep-dives on how to design a CorDapp to solve a specific problem
+* **Letter of Credit demo** - A demo of a Letter of Credit application showcasing Corda's unique features
+* **Coding a CorDapp in 30/45/60 minutes**
+* **Corda challenges** - Get attendees to solve mini Corda programming challenges
+* **Corda hackathon**
 
 Remember that your Corda meetup is a great opportunity for other members of the local Corda community to speak as well. For example, it can be very powerful to hear a local Corda partner talk about the work they've done on Corda.
 
