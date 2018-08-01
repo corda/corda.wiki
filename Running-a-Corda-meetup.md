@@ -1,6 +1,7 @@
 ## Contents
 
 * [How do I become a Corda meetup organiser?](#how-do-i-become-a-corda-meetup-organiser)
+* [What support can you offer me as a Corda meetup organiser?](#what-support-can-you-offer-me-as-a-corda-meetup-organiser)
 
 Are you interested in starting your own Corda meetup? This page describes the process for starting a new Corda meetup. We regularly support the creation of new Corda meetup groups, which often grow to become a focal point for the local Corda community!
 
