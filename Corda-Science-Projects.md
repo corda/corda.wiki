@@ -1,15 +1,10 @@
 We're always looking for contributions to Corda, whether it's new features, bug fixes, refactors or open-source CorDapps. Past community CorDapps and Corda projects are listed on the [code page](https://www.corda.net/samples).
 
-If you're looking for inspiration, here's a list of ideas for features and CorDapps (each CorDapp demonstrates a feature or pattern for which no samples currently exist). Feel free to build one of these - or anything else you have in mind! - and include it in the Corda open-source project. If it's a feature, you'll need to PR it back in by following the [contributing instructions](https://docs.corda.net/contributing.html). If it's a CorDapp, send it to us for inclusion on our [code page](https://www.corda.net/samples/).
+If you're looking for inspiration, here's a list of ideas for CorDapps (each CorDapp demonstrates a feature or pattern for which no samples currently exist). Feel free to build one of these - or anything else you have in mind! - and send it to us for inclusion on our [code page](https://www.corda.net/samples/).
 
-If you'd like to contribute bug fixes and refactors instead, please see our [good first issues](https://github.com/corda/corda/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22).
+If you'd like to contribute bug fixes, features or refactors instead, please see our [good first issues](https://github.com/corda/corda/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22).
 
 If you hit a wall, reach out on the `#contributing` channel on the [Corda Slack](http://slack.corda.net/).
-
-### Feature ideas
-
-* **Case-insensitive vault queries**: The ability to query states from the node's vault in a case-insensitive way. See this [StackOverflow example](https://stackoverflow.com/questions/50600931/how-to-query-based-on-a-field-but-ignorecase-using-querycriteriautils)
-* **Extend Dockerform**: Extend the [Dockerform task](https://docs.corda.net/head/generating-a-node.html#the-dockerform-task) to support the `sshdPort` configuration option (supported by regular Cordform), allowing the node shell to be enabled on the Dockerised node
 
 ### CorDapp ideas
 
