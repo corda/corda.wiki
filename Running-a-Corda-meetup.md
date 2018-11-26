@@ -16,9 +16,8 @@ If you have any questions or want to take the next steps in starting your Corda 
 ## How do I become a Corda meetup organiser?
 
 1. Read this Wiki page
-2. [Get in touch](mailto:devrel@r3.com) to see how we can support you
-3. Create a Corda meetup on [meetup.com](https://www.meetup.com/) or similar (examples: [London](https://www.meetup.com/London-Corda-Meetup/), [NYC](https://www.meetup.com/New-York-Corda-Meetup/))
-4. [Contact us](mailto:devrel@r3.com) to have your meetup listed in the official [Corda meetup organisation](https://www.meetup.com/pro/corda/)
+2. Create a Corda meetup on [meetup.com](https://www.meetup.com/) or similar (examples: [London](https://www.meetup.com/London-Corda-Meetup/), [NYC](https://www.meetup.com/New-York-Corda-Meetup/))
+3. [Contact us](mailto:devrel@r3.com) to have your meetup listed in the official [Corda meetup organisation](https://www.meetup.com/pro/corda/)
 
 ## How do I run my first Corda meetup?
 
